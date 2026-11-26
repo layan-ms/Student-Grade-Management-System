@@ -1,7 +1,7 @@
-# Student Management System
+# Student Grade Management System
 
 ## About the Project
-A student management system developed as a university team project using Java and JavaFX. The system helps manage student information and academic grades.
+A student grade management system developed as a university team project using Java and JavaFX. The system helps manage student information and academic grades.
 
 ## Technologies Used
 - Java
