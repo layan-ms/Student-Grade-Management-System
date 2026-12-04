@@ -1,0 +1,23 @@
+.main-container {
+    -fx-background-color: #f4f6fa;
+    -fx-padding: 30;
+}
+
+.title-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.main-button {
+    -fx-pref-width: 200px;
+    -fx-pref-height: 40px;
+    -fx-font-size: 14px;
+}
+
+.logout-button {
+    -fx-pref-width: 200px;
+    -fx-pref-height: 40px;
+    -fx-font-size: 14px;
+    -fx-background-color: #d9534f;
+    -fx-text-fill: white;
+}
